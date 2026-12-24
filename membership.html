@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Membership, Categories &amp; Fees — ISSAC-B | Powered by IDDASIA</title>
+  <meta name="description" content="Explore ISSAC-B membership categories for detective agencies, security agencies, and independent investigators, plus official fees, pro-rata rules, and interactive calculator.">
+  <link rel="icon" type="image/png" href="assets/images/issac-b-logo.png">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <div class="top-strip">
+    <div class="container top-strip-inner">
+      <div class="top-strip-left">
+        <span><span class="status-dot"></span>Powered &amp; Funded by IDDASIA Security Services Pvt. Ltd.</span>
+        <span>ISO 9001:2015 · PSARA-Licensed · AID0169</span>
+      </div>
+      <div class="top-strip-right">
+        <a href="tel:+919428377550">+91 94283 77550</a>
+        <a href="mailto:info@iddasia.co.in">info@iddasia.co.in</a>
+        <a href="https://www.iddasia.co.in" target="_blank" rel="noopener">iddasia.co.in ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-lockup" aria-label="ISSAC-B Home">
+        <div class="brand-seals">
+          <span class="logo-seal logo-seal--issac">
+            <img src="assets/images/issac-b-logo.png" alt="ISSAC-B Official Logo">
+          </span>
+          <span class="logo-seal logo-seal--iddasia">
+            <img src="assets/images/iddasia-logo.png" alt="IDDASIA Official Logo">
+          </span>
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">ISSAC<span>-B</span></span>
+          <span class="brand-sub">Powered by IDDASIA</span>
+        </div>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary Navigation">
+        <a href="index.html">Home</a>
+        <a href="membership.html" class="active">Membership</a>
+        <a href="governance.html">Code of Conduct</a>
+        <a href="faq.html">FAQ</a>
+        <a href="contact.html">Contact</a>
+        <a href="apply.html" class="header-cta">Join ISSAC-B</a>
+      </nav>
+
+      <button class="menu-toggle" type="button" aria-label="Toggle Menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero grid-backdrop">
+      <div class="container page-hero-inner">
+        <div class="page-hero-content">
+          <div class="eyebrow">Membership Program</div>
+          <h1>Membership Categories &amp; <span class="gold">Official Fees</span></h1>
+          <p>
+            Structured for transparency and inclusivity — welcoming global private detective agencies, licensed security firms, independent loyal investigators, trainees, and strategic partners under IDDASIA's unified framework.
+          </p>
+        </div>
+        <div class="page-hero-seals">
+          <span class="logo-seal logo-seal--issac"><img src="assets/images/issac-b-logo.png" alt="ISSAC-B Logo"></span>
+          <span class="logo-seal logo-seal--iddasia"><img src="assets/images/iddasia-logo.png" alt="IDDASIA Logo"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Fee Calculator -->
+    <section class="section-pad">
+      <div class="container split-feature" style="align-items:start;">
+        <div class="reveal">
+          <div class="eyebrow">01 / Transparent Fee Structure</div>
+          <h2 class="section-title">Official <span class="gold">Membership Fee</span> Calculator</h2>
+          <p class="section-lead" style="margin-bottom:22px;">
+            Calculate your exact payable fee according to IDDASIA's official ISSAC-B application rules, including the <strong>1st July mid-year 50% pro-rata rule</strong> and applicable 18% GST.
+          </p>
+          <ul class="card-list" style="margin-bottom:28px;">
+            <li><strong>Calendar Validity:</strong> 1st January to 31st December every year for all categories.</li>
+            <li><strong>Annual Renewal:</strong> Due on or before <strong>31st December</strong> for the upcoming calendar year.</li>
+            <li><strong>Mid-Year Pro-Rata:</strong> Applying on or after <strong>1st July</strong> requires 50% Annual Fee + full one-time Admission Fee + GST.</li>
+            <li><strong>Policy:</strong> Membership is individual/entity-specific, non-transferable, and non-refundable.</li>
+          </ul>
+          <a href="apply.html" class="btn btn-gold">Proceed to Application Form</a>
+        </div>
+
+        <div class="fee-calc-box reveal" id="fee-calculator">
+          <div class="card-index" style="margin-bottom:20px;">
+            <span>INTERACTIVE CALCULATOR</span>
+            <span>INR (₹)</span>
+          </div>
+
+          <div class="calc-controls">
+            <div>
+              <label style="display:block; font-family:var(--font-mono); font-size:0.68rem; letter-spacing:0.12em; text-transform:uppercase; color:var(--text-muted); margin-bottom:8px;">
+                Application Track
+              </label>
+              <div class="toggle-group">
+                <button type="button" class="toggle-btn active" data-calc-category="company">Company</button>
+                <button type="button" class="toggle-btn" data-calc-category="individual">Individual</button>
+              </div>
+            </div>
+            <div>
+              <label style="display:block; font-family:var(--font-mono); font-size:0.68rem; letter-spacing:0.12em; text-transform:uppercase; color:var(--text-muted); margin-bottom:8px;">
+                Joining Date
+              </label>
+              <div class="toggle-group">
+                <button type="button" class="toggle-btn active" data-calc-period="standard">Jan – Jun</button>
+                <button type="button" class="toggle-btn" data-calc-period="prorata">Jul – Dec</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="calc-summary">
+            <div class="calc-row">
+              <span>Selected Track</span>
+              <span class="mono" id="calc-cat-label" style="font-size:0.84rem; text-align:right;">Ordinary Member (Company / Agency)</span>
+            </div>
+            <div class="calc-row">
+              <span>Admission Fee (One-Time)</span>
+              <span class="mono" id="calc-admission">₹5,000/-</span>
+            </div>
+            <div class="calc-row">
+              <span>Annual Membership Fee</span>
+              <span class="mono" id="calc-annual">₹10,000/-</span>
+            </div>
+            <div class="calc-row">
+              <span>GST (18%)</span>
+              <span class="mono" id="calc-gst">₹2,700/-</span>
+            </div>
+            <div class="calc-row">
+              <strong style="color:var(--text-primary); font-family:var(--font-mono); font-size:0.8rem; letter-spacing:0.1em; text-transform:uppercase;">Total Payable</strong>
+              <span class="calc-total" id="calc-total">₹17,700/-</span>
+            </div>
+          </div>
+
+          <div class="calc-note" id="calc-note">
+            Full Calendar Year Rate (1st January – 31st December): Renewable on or before 31st December each year. Fees are non-refundable &amp; non-transferable.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5 Official Membership Categories (Code of Conduct Sections 1 & 5) -->
+    <section class="section-pad section-divider grid-backdrop">
+      <div class="container">
+        <div class="reveal" style="max-width:780px; margin-bottom:44px;">
+          <div class="eyebrow">02 / Unified Charter Classifications</div>
+          <h2 class="section-title">Five Membership <span class="gold">Categories</span></h2>
+          <p class="section-lead">
+            The official application form enrolls members under <strong>Ordinary Member (Company)</strong> and <strong>Ordinary Member (Individual)</strong>, while the Unified Code of Conduct (IDDASIA/COC/2025) recognizes five operational classifications across the council.
+          </p>
+        </div>
+
+        <div class="table-wrap reveal">
+          <table>
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>Category (COC 2025)</th>
+                <th>Who It Covers</th>
+                <th>Application Track</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td style="color:var(--gold); font-family:var(--font-mono);">01</td>
+                <td><strong style="color:var(--text-primary);">Detective Agency Member</strong></td>
+                <td>Owners &amp; firms providing private investigation, corporate, matrimonial, surveillance, or forensic services.</td>
+                <td>Ordinary Member (Company)</td>
+              </tr>
+              <tr>
+                <td style="color:var(--gold); font-family:var(--font-mono);">02</td>
+                <td><strong style="color:var(--text-primary);">Private Security Service Provider</strong></td>
+                <td>Licensed security agencies deploying guarding, industrial, commercial, executive, or event protection teams.</td>
+                <td>Ordinary Member (Company)</td>
+              </tr>
+              <tr>
+                <td style="color:var(--gold); font-family:var(--font-mono);">03</td>
+                <td><strong style="color:var(--text-primary);">Individual Investigator Member</strong></td>
+                <td>Loyal, lawful independent private detectives &amp; investigators operating without a formal agency.</td>
+                <td>Ordinary Member (Individual)</td>
+              </tr>
+              <tr>
+                <td style="color:var(--gold); font-family:var(--font-mono);">04</td>
+                <td><strong style="color:var(--text-primary);">Student / Trainee Member</strong></td>
+                <td>Aspiring professionals enrolled via IDDASIA's Detective Training Institute (DTI) or recognized equivalents.</td>
+                <td>Contact HQ for Track</td>
+              </tr>
+              <tr>
+                <td style="color:var(--gold); font-family:var(--font-mono);">05</td>
+                <td><strong style="color:var(--text-primary);">Associate / Partner Member</strong></td>
+                <td>Corporate risk officers, legal experts, cyber analysts, consultants, and allied strategic partners.</td>
+                <td>Contact HQ for Track</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Onboarding & Verification Process -->
+    <section class="section-pad section-divider">
+      <div class="container">
+        <div class="reveal" style="text-align:center; max-width:720px; margin:0 auto 48px;">
+          <div class="eyebrow eyebrow-center">03 / Onboarding Workflow</div>
+          <h2 class="section-title">How to Become a <span class="gold">Verified Member</span></h2>
+          <p class="section-lead" style="margin:0 auto;">
+            Every applicant undergoes strict compliance and ethical vetting to preserve the integrity and trust of the ISSAC-B council worldwide.
+          </p>
+        </div>
+
+        <div class="steps-grid reveal">
+          <div class="step-card">
+            <div class="step-num">01</div>
+            <h4>Prepare Dossier</h4>
+            <p>Complete our 2-step online membership form with personal, company legal status, GST/PF/ESI (if applicable), PDAR/PSARA license, and service specialization.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">02</div>
+            <h4>Submit Documents</h4>
+            <p>Upload/share KYC identity verification, police verification, two references, signed NDA, conflict-of-interest declaration, and DPDP consent.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">03</div>
+            <h4>Review &amp; Payment</h4>
+            <p>IDDASIA's secretariat verifies credentials and issues confirmation alongside official payment remittance details for the calculated fee.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">04</div>
+            <h4>Council Induction</h4>
+            <p>Receive official confirmation email, payment receipt, DTI/CPD orientation guidance, and access to the ISSAC-B advisory network.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Required Onboarding Checklist -->
+    <section class="section-pad-sm section-divider">
+      <div class="container">
+        <div class="grid-2 reveal">
+          <div class="card">
+            <div class="card-index"><span>CHECKLIST · COMPLIANCE</span></div>
+            <h3>Mandatory Onboarding Requirements</h3>
+            <ul class="card-list">
+              <li>KYC Identity &amp; Address Verification</li>
+              <li>Police Verification Clearance</li>
+              <li>Two Professional References</li>
+              <li>Signed Non-Disclosure Agreement (NDA)</li>
+              <li>Conflict-of-Interest Declaration</li>
+              <li>Data Processing Consent &amp; Legal Compliance Acceptance</li>
+              <li>PDAR / PSARA License Number (for agencies / applicable jurisdictions)</li>
+              <li>DTI Training or Recognized Equivalent &amp; Annual CPD Refresher Hours</li>
+            </ul>
+          </div>
+
+          <div class="card card-gold">
+            <div class="card-index"><span>MEMBER WELFARE</span></div>
+            <h3>What You Gain as an Active Member</h3>
+            <ul class="card-list">
+              <li>Global surveillance insights &amp; risk forecasting</li>
+              <li>Cross-agency networking &amp; strategic advisory collaboration</li>
+              <li>DTI training credits &amp; continuing education pathways</li>
+              <li>Legal helpline access for bona-fide lawful operations</li>
+              <li>Peer support network &amp; safety advisories</li>
+              <li>Crisis assistance &amp; ethical dispute resolution</li>
+              <li>Institutional affiliation with IDDASIA (ISO 9001:2015)</li>
+            </ul>
+            <div style="margin-top:24px;">
+              <a href="apply.html" class="btn btn-gold btn-sm">Apply Now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="footer-seals">
+            <span class="logo-seal logo-seal--issac"><img src="assets/images/issac-b-logo.png" alt="ISSAC-B Logo"></span>
+            <span class="logo-seal logo-seal--iddasia"><img src="assets/images/iddasia-logo.png" alt="IDDASIA Logo"></span>
+          </div>
+          <p style="font-family:var(--font-display); font-size:1.15rem; color:var(--text-primary); margin-bottom:6px;">ISSAC<span style="color:var(--gold);">-B</span></p>
+          <p style="font-size:0.88rem; color:var(--text-secondary); margin-bottom:10px;">International Strategic Surveillance &amp; Advisory Council for Business. Powered &amp; fully funded by IDDASIA Security Services Pvt. Ltd.</p>
+          <p class="sanskrit-motto" style="color:var(--gold); font-size:0.9rem;">"सर्वदृष्टिः, सुरक्षितिः, रणनीतिः।" &nbsp;·&nbsp; || राष्ट्र सुरक्षा प्रथमः ||</p>
+        </div>
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="membership.html">Membership &amp; Fees</a></li>
+            <li><a href="apply.html">Apply Online</a></li>
+            <li><a href="governance.html">Code of Conduct</a></li>
+            <li><a href="faq.html">Official FAQ</a></li>
+            <li><a href="contact.html">Contact &amp; Credentials</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>IDDASIA Ecosystem</h4>
+          <ul class="footer-links">
+            <li><a href="https://www.iddasia.co.in" target="_blank" rel="noopener">IDDASIA Official Website ↗</a></li>
+            <li><a href="https://www.iddasia.co.in/issac-b-home" target="_blank" rel="noopener">ISSAC-B on iddasia.co.in ↗</a></li>
+            <li><a href="https://www.iddasia.co.in/detectivetraininginstitute" target="_blank" rel="noopener">Detective Training Institute (DTI) ↗</a></li>
+            <li><a href="https://www.iddasia.co.in/security-services" target="_blank" rel="noopener">Security Services ↗</a></li>
+            <li><a href="https://www.iddasia.co.in/code-of-conduct" target="_blank" rel="noopener">IDDASIA/COC/2025 Charter ↗</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Headquarters</h4>
+          <ul class="footer-links">
+            <li>SF-18, Kadambam Complex, Kothi Char Rasta, Ramji Mandir Pole, Opp. Government Press, Raopura, Vadodara, Gujarat – 390001</li>
+            <li>Phone / WhatsApp: <a href="tel:+919428377550" style="color:var(--gold-bright);">+91 94283 77550</a></li>
+            <li>Email: <a href="mailto:info@iddasia.co.in">info@iddasia.co.in</a></li>
+            <li>Accounts: <a href="mailto:accounts@iddasia.co.in">accounts@iddasia.co.in</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span class="current-year">2026</span> ISSAC-B · Operated &amp; Funded by IDDASIA Security Services Pvt. Ltd. (CIN: U74999GJ2020PTC116979).</span>
+        <span>Discreet intelligence and protection for confident business decisions.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

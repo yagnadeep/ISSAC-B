@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Become an ISSAC-B Member — Application Dossier | Powered by IDDASIA</title>
+  <meta name="description" content="Complete the 2-step ISSAC-B Membership Application Form to generate your official Application Reference ID and submit directly to IDDASIA HQ.">
+  <link rel="icon" type="image/png" href="assets/images/issac-b-logo.png">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <div class="top-strip">
+    <div class="container top-strip-inner">
+      <div class="top-strip-left">
+        <span><span class="status-dot"></span>Powered &amp; Funded by IDDASIA Security Services Pvt. Ltd.</span>
+        <span>ISO 9001:2015 · PSARA-Licensed · AID0169</span>
+      </div>
+      <div class="top-strip-right">
+        <a href="tel:+919428377550">+91 94283 77550</a>
+        <a href="mailto:info@iddasia.co.in">info@iddasia.co.in</a>
+        <a href="https://www.iddasia.co.in" target="_blank" rel="noopener">iddasia.co.in ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-lockup" aria-label="ISSAC-B Home">
+        <div class="brand-seals">
+          <span class="logo-seal logo-seal--issac"><img src="assets/images/issac-b-logo.png" alt="ISSAC-B Official Logo"></span>
+          <span class="logo-seal logo-seal--iddasia"><img src="assets/images/iddasia-logo.png" alt="IDDASIA Official Logo"></span>
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">ISSAC<span>-B</span></span>
+          <span class="brand-sub">Powered by IDDASIA</span>
+        </div>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary Navigation">
+        <a href="index.html">Home</a>
+        <a href="membership.html">Membership</a>
+        <a href="governance.html">Code of Conduct</a>
+        <a href="faq.html">FAQ</a>
+        <a href="contact.html">Contact</a>
+        <a href="apply.html" class="header-cta active">Join ISSAC-B</a>
+      </nav>
+
+      <button class="menu-toggle" type="button" aria-label="Toggle Menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero grid-backdrop">
+      <div class="container page-hero-inner">
+        <div class="page-hero-content">
+          <div class="eyebrow">Official Application Dossier</div>
+          <h1>Become an <span class="gold">ISSAC-B Member</span></h1>
+          <p>
+            Mirroring the official 2-step form from iddasia.co.in. Complete your profile below to generate a downloadable application dossier with an instant Reference ID ready for submission via Email, WhatsApp, or Speed Post / Courier.
+          </p>
+        </div>
+        <div class="page-hero-seals">
+          <span class="logo-seal logo-seal--issac"><img src="assets/images/issac-b-logo.png" alt="ISSAC-B Logo"></span>
+          <span class="logo-seal logo-seal--iddasia"><img src="assets/images/iddasia-logo.png" alt="IDDASIA Logo"></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad">
+      <div class="container" style="max-width:960px;">
+        <div class="form-shell">
+          <!-- Step Indicator -->
+          <div class="stepper" role="tablist" aria-label="Application Progress">
+            <div class="stepper-item active" data-step-indicator="0">
+              <span class="stepper-dot">1</span>
+              <span>Personal &amp; Address</span>
+            </div>
+            <span class="stepper-line"></span>
+            <div class="stepper-item" data-step-indicator="1">
+              <span class="stepper-dot">2</span>
+              <span>Compliance &amp; Services</span>
+            </div>
+            <span class="stepper-line"></span>
+            <div class="stepper-item" data-step-indicator="2">
+              <span class="stepper-dot">3</span>
+              <span>Dossier &amp; Dispatch</span>
+            </div>
+          </div>
+
+          <form id="issac-apply-form" novalidate>
+            <!-- STEP 1 -->
+            <div class="form-step active" id="step-1">
+              <div class="form-grid">
+                <div class="form-group">
+                  <label for="membershipCategory">Membership Category <span class="req">*</span></label>
+                  <select id="membershipCategory" name="membershipCategory" class="form-control" required data-label="Membership Category">
+                    <option value="Ordinary Member (Company)">Ordinary Member (Company / Agency)</option>
+                    <option value="Ordinary Member (Individual)">Ordinary Member (Individual Investigator)</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label for="joiningWindow">Joining Period (Fee Rate) <span class="req">*</span></label>
+                  <select id="joiningWindow" name="joiningWindow" class="form-control" required data-label="Joining Period">
+                    <option value="standard">Jan – Jun (Full Year: ₹17,700/- incl. GST)</option>
+                    <option value="prorata">Jul – Dec (Mid-Year 50% Pro-Rata: ₹11,800/- incl. GST)</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label for="fullName">Full Name <span class="req">*</span></label>
+                  <input type="text" id="fullName" name="fullName" class="form-control" placeholder="As per official government ID" required data-label="Full Name">
+                </div>
+
+                <div class="form-group">
+                  <label for="dob">Date of Birth <span class="req">*</span></label>
+                  <input type="date" id="dob" name="dob" class="form-control" required data-label="Date of Birth">
+                </div>
+
+                <div class="form-group">
+                  <label for="email">Official Email <span class="req">*</span></label>
+                  <input type="email" id="email" name="email" class="form-control" placeholder="name@agency.com" required data-label="Official Email">
+                </div>
+
+                <div class="form-group">
+                  <label for="phone">Phone / WhatsApp Number <span class="req">*</span></label>
+                  <input type="tel" id="phone" name="phone" class="form-control" placeholder="+91 XXXXX XXXXX" required data-label="Phone / WhatsApp Number">
+                </div>
+
+                <div class="form-group">
+                  <label for="mailingPref">Preferred Mailing Address <span class="req">*</span></label>
+                  <select id="mailingPref" name="mailingPref" class="form-control" required data-label="Preferred Mailing Address">
+                    <option value="Business Address">Business / Agency Address</option>
+                    <option value="Residential Address">Residential Address</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label for="employmentStatus">Employment / Role Status <span class="req">*</span></label>
+                  <select id="employmentStatus" name="employmentStatus" class="form-control" required data-label="Employment Status">
+                    <option value="Agency Owner / Director">Agency Owner / Director</option>
+                    <option value="Security Service Provider">Security Service Provider</option>
+                    <option value="Independent Private Investigator">Independent Private Investigator (No Agency)</option>
+                    <option value="Corporate Security / Risk Officer">Corporate Security / Risk Officer</option>
+                    <option value="Consultant / Strategic Advisor">Consultant / Strategic Advisor</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label for="companyName">Company / Agency Name (if any)</label>
+                  <input type="text" id="companyName" name="companyName" class="form-control" placeholder="Leave blank if independent investigator">
+                </div>
+
+                <div class="form-group">
+                  <label for="cityCountry">City, State &amp; Country <span class="req">*</span></label>
+                  <input type="text" id="cityCountry" name="cityCountry" class="form-control" placeholder="e.g., Vadodara, Gujarat, India" required data-label="City, State & Country">
+                </div>
+
+                <div class="form-group full">
+                  <label for="businessAddress">Business / Office Address</label>
+                  <textarea id="businessAddress" name="businessAddress" class="form-control" placeholder="Complete office address with PIN / Postal Code"></textarea>
+                </div>
+
+                <div class="form-group full">
+                  <label for="residentialAddress">Residential Address <span class="req">*</span></label>
+                  <textarea id="residentialAddress" name="residentialAddress" class="form-control" placeholder="Complete residential address with PIN / Postal Code" required data-label="Residential Address"></textarea>
+                </div>
+              </div>
+
+              <div class="form-actions" style="justify-content:flex-end;">
+                <button type="button" class="btn btn-gold" id="to-step-2">Continue to Step 2 →</button>
+              </div>
+            </div>
+
+            <!-- STEP 2 -->
+            <div class="form-step" id="step-2">
+              <div class="form-grid">
+                <div class="form-group">
+                  <label for="jobTitle">Job Title / Designation <span class="req">*</span></label>
+                  <input type="text" id="jobTitle" name="jobTitle" class="form-control" placeholder="e.g., Managing Director / Lead Investigator" required data-label="Job Title">
+                </div>
+
+                <div class="form-group">
+                  <label for="legalStatus">Legal Status <span class="req">*</span></label>
+                  <select id="legalStatus" name="legalStatus" class="form-control" required data-label="Legal Status">
+                    <option value="Private Limited">Private Limited Company</option>
+                    <option value="Limited Company">Public / Limited Company</option>
+                    <option value="Partnership / LLP">Partnership / LLP</option>
+                    <option value="Proprietorship">Proprietorship</option>
+                    <option value="Individual (Independent)">Individual (Independent Investigator)</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label for="incDate">Date of Incorporation / Practice Start</label>
+                  <input type="date" id="incDate" name="incDate" class="form-control">
+                </div>
+
+                <div class="form-group">
+                  <label for="licenseNo">PDAR / PSARA License or Govt ID No. <span class="req">*</span></label>
+                  <input type="text" id="licenseNo" name="licenseNo" class="form-control" placeholder="License number or Independent ID ref." required data-label="PDAR / PSARA License or ID Number">
+                </div>
+
+                <div class="form-group">
+                  <label for="gstNo">GST Number (if registered)</label>
+                  <input type="text" id="gstNo" name="gstNo" class="form-control" placeholder="Optional">
+                </div>
+
+                <div class="form-group">
+                  <label for="pfNo">PF Regn. Number (if applicable)</label>
+                  <input type="text" id="pfNo" name="pfNo" class="form-control" placeholder="Optional">
+                </div>
+
+                <div class="form-group">
+                  <label for="esiNo">ESI Regn. Number (if applicable)</label>
+                  <input type="text" id="esiNo" name="esiNo" class="form-control" placeholder="Optional">
+                </div>
+
+                <div class="form-group full">
+                  <label for="duties">Primary Duties &amp; Operational Specialization</label>
+                  <textarea id="duties" name="duties" class="form-control" placeholder="Briefly describe your agency/investigation experience and jurisdiction..."></textarea>
+                </div>
+
+                <div class="form-group full">
+                  <label>Services Offered (Select all that apply)</label>
+                  <div class="checkbox-grid">
+                    <label class="chip-check"><input type="checkbox" name="services" value="Corporate Investigations"> Corporate Investigations</label>
+                    <label class="chip-check"><input type="checkbox" name="services" value="Surveillance & Shadowing"> Surveillance &amp; Shadowing</label>
+                    <label class="chip-check"><input type="checkbox" name="services" value="Background Verification"> Background Verification</label>
+                    <label class="chip-check"><input type="checkbox" name="services" value="Matrimonial / Domestic Affairs"> Matrimonial / Domestic</label>
+                    <label class="chip-check"><input type="checkbox" name="services" value="Cyber Forensics & OSINT"> Cyber Forensics &amp; OSINT</label>
+                    <label class="chip-check"><input type="checkbox" name="services" value="Missing Person Tracking"> Missing Person Tracking</label>
+                    <label class="chip-check"><input type="checkbox" name="services" value="Due Diligence & Asset Tracing"> Due Diligence &amp; Assets</label>
+                    <label class="chip-check"><input type="checkbox" name="services" value="Fraud & Financial Inquiry"> Fraud &amp; Financial Inquiry</label>
+                    <label class="chip-check"><input type="checkbox" name="services" value="Industrial Security Guards"> Industrial Security Guards</label>
+                    <label class="chip-check"><input type="checkbox" name="services" value="Executive / VIP Protection"> Executive / VIP Protection</label>
+                    <label class="chip-check"><input type="checkbox" name="services" value="Event & Residential Security"> Event &amp; Residential Security</label>
+                    <label class="chip-check"><input type="checkbox" name="services" value="TSCM / Bug Sweeping"> TSCM / Bug Sweeping</label>
+                    <label class="chip-check"><input type="checkbox" name="services" value="IPR & Counterfeit Inquiry"> IPR &amp; Anti-Counterfeit</label>
+                    <label class="chip-check"><input type="checkbox" name="services" value="Insurance Claim Verification"> Insurance Claim Checks</label>
+                    <label class="chip-check"><input type="checkbox" name="services" value="Legal & Risk Advisory"> Legal &amp; Risk Advisory</label>
+                  </div>
+                </div>
+
+                <div class="form-group full">
+                  <label class="chip-check" style="padding:14px; border-color:var(--gold-border);">
+                    <input type="checkbox" id="declaration" required data-label="Unified Code of Conduct & Compliance Declaration">
+                    <span>I agree to abide by the <strong>Unified Code of Conduct (IDDASIA/COC/2025)</strong>, confirm my practice is lawful and ethical, and understand membership fees are non-refundable and non-transferable.</span>
+                  </label>
+                </div>
+              </div>
+
+              <div class="notice-box">
+                <strong>Important Submission Note:</strong> This static portal prepares your complete application dossier and assigns a Reference ID in your browser without storing private data on third-party servers. After clicking below, dispatch your dossier directly to <strong>info@iddasia.co.in</strong> or <strong>WhatsApp (+91 94283 77550)</strong> — or mail a signed copy via Speed Post / Courier to IDDASIA HQ along with your KYC, police verification, references, and NDA.
+              </div>
+
+              <div class="form-actions">
+                <button type="button" class="btn btn-ghost" id="back-to-step-1">← Back to Step 1</button>
+                <button type="submit" class="btn btn-gold" id="submit-application">Generate Application Dossier</button>
+              </div>
+            </div>
+
+            <!-- STEP 3: Confirmation / Dossier Summary -->
+            <div class="form-step" id="step-3">
+              <div class="dossier-result">
+                <div class="eyebrow" style="margin-bottom:8px;">Dossier Generated Successfully</div>
+                <h3 style="font-family:var(--font-display); font-size:1.75rem; color:var(--text-primary);">Application Ready for Official Submission</h3>
+                <div class="ref-badge" id="ref-id-display">ISSACB-2026-000000</div>
+
+                <div class="grid-2" style="gap:12px; margin-bottom:20px;">
+                  <div style="background:rgba(255,255,255,0.03); border:1px solid var(--border-subtle); padding:12px 14px; border-radius:var(--radius-sm);">
+                    <span style="font-family:var(--font-mono); font-size:0.65rem; color:var(--text-muted); text-transform:uppercase;">Applicant</span>
+                    <strong style="display:block; color:var(--text-primary); margin-top:2px;" id="summary-applicant">—</strong>
+                  </div>
+                  <div style="background:rgba(255,255,255,0.03); border:1px solid var(--border-subtle); padding:12px 14px; border-radius:var(--radius-sm);">
+                    <span style="font-family:var(--font-mono); font-size:0.65rem; color:var(--text-muted); text-transform:uppercase;">Category</span>
+                    <strong style="display:block; color:var(--text-primary); margin-top:2px;" id="summary-category">—</strong>
+                  </div>
+                  <div style="background:rgba(255,255,255,0.03); border:1px solid var(--border-subtle); padding:12px 14px; border-radius:var(--radius-sm);">
+                    <span style="font-family:var(--font-mono); font-size:0.65rem; color:var(--text-muted); text-transform:uppercase;">License / ID</span>
+                    <strong style="display:block; color:var(--text-primary); margin-top:2px;" id="summary-license">—</strong>
+                  </div>
+                  <div style="background:rgba(255,255,255,0.03); border:1px solid var(--border-subtle); padding:12px 14px; border-radius:var(--radius-sm);">
+                    <span style="font-family:var(--font-mono); font-size:0.65rem; color:var(--text-muted); text-transform:uppercase;">Estimated Payable Fee</span>
+                    <strong style="display:block; color:var(--gold); margin-top:2px;" id="summary-fee">—</strong>
+                  </div>
+                </div>
+
+                <pre id="summary-raw" style="background:#04060a; border:1px solid var(--border-subtle); border-radius:var(--radius-sm); padding:16px; font-family:var(--font-mono); font-size:0.75rem; color:var(--text-secondary); white-space:pre-wrap; max-height:240px; overflow-y:auto; margin-bottom:22px;"></pre>
+
+                <div class="no-print" style="display:flex; flex-wrap:wrap; gap:12px;">
+                  <a href="#" id="btn-send-email" class="btn btn-gold btn-sm">Send via Email (info@iddasia.co.in)</a>
+                  <a href="#" id="btn-send-whatsapp" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Send via WhatsApp</a>
+                  <button type="button" id="btn-download-dossier" class="btn btn-ghost btn-sm">Download .TXT Dossier</button>
+                  <button type="button" onclick="window.print()" class="btn btn-ghost btn-sm">Print / Save PDF</button>
+                </div>
+
+                <p class="no-print" style="margin-top:18px; font-size:0.86rem; color:var(--text-muted);">
+                  Alternatively, complete the hosted form directly on <a href="https://www.iddasia.co.in/become-a-member-of-issac-b" target="_blank" rel="noopener" style="color:var(--gold);">iddasia.co.in/become-a-member-of-issac-b ↗</a>.
+                </p>
+              </div>
+            </div>
+
+            <div class="form-error" id="form-error" role="alert" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="footer-seals">
+            <span class="logo-seal logo-seal--issac"><img src="assets/images/issac-b-logo.png" alt="ISSAC-B Logo"></span>
+            <span class="logo-seal logo-seal--iddasia"><img src="assets/images/iddasia-logo.png" alt="IDDASIA Logo"></span>
+          </div>
+          <p style="font-family:var(--font-display); font-size:1.15rem; color:var(--text-primary); margin-bottom:6px;">ISSAC<span style="color:var(--gold);">-B</span></p>
+          <p style="font-size:0.88rem; color:var(--text-secondary); margin-bottom:10px;">International Strategic Surveillance &amp; Advisory Council for Business. Powered &amp; fully funded by IDDASIA Security Services Pvt. Ltd.</p>
+          <p class="sanskrit-motto" style="color:var(--gold); font-size:0.9rem;">"सर्वदृष्टिः, सुरक्षितिः, रणनीतिः।" &nbsp;·&nbsp; || राष्ट्र सुरक्षा प्रथमः ||</p>
+        </div>
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="membership.html">Membership &amp; Fees</a></li>
+            <li><a href="apply.html">Apply Online</a></li>
+            <li><a href="governance.html">Code of Conduct</a></li>
+            <li><a href="faq.html">Official FAQ</a></li>
+            <li><a href="contact.html">Contact &amp; Credentials</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>IDDASIA Ecosystem</h4>
+          <ul class="footer-links">
+            <li><a href="https://www.iddasia.co.in" target="_blank" rel="noopener">IDDASIA Official Website ↗</a></li>
+            <li><a href="https://www.iddasia.co.in/issac-b-home" target="_blank" rel="noopener">ISSAC-B on iddasia.co.in ↗</a></li>
+            <li><a href="https://www.iddasia.co.in/detectivetraininginstitute" target="_blank" rel="noopener">Detective Training Institute (DTI) ↗</a></li>
+            <li><a href="https://www.iddasia.co.in/code-of-conduct" target="_blank" rel="noopener">IDDASIA/COC/2025 Charter ↗</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Headquarters</h4>
+          <ul class="footer-links">
+            <li>SF-18, Kadambam Complex, Kothi Char Rasta, Ramji Mandir Pole, Opp. Government Press, Raopura, Vadodara, Gujarat – 390001</li>
+            <li>Phone / WhatsApp: <a href="tel:+919428377550" style="color:var(--gold-bright);">+91 94283 77550</a></li>
+            <li>Email: <a href="mailto:info@iddasia.co.in">info@iddasia.co.in</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span class="current-year">2026</span> ISSAC-B · Operated &amp; Funded by IDDASIA Security Services Pvt. Ltd.</span>
+        <span>Controlled Document: IDDASIA/COC/2025 (Rev. 3.3)</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

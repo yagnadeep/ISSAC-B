@@ -1,0 +1,10 @@
+{
+  "name": "issac-b-official-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Official static website for ISSAC-B (International Strategic Surveillance & Advisory Council for Business), powered and funded by IDDASIA Security Services Pvt. Ltd.",
+  "scripts": {
+    "dev": "python3 -m http.server 8000",
+    "start": "python3 -m http.server 8000"
+  }
+}
